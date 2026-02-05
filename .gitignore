@@ -1,0 +1,11 @@
+# Ignore Python virtual environment
+bin/
+include/
+lib/
+pyvenv.cfg
+
+# macOS junk
+.DS_Store
+
+
+
